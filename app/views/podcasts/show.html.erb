@@ -1,0 +1,12 @@
+<h1><%= @podcast.title %></h1>
+
+<p><strong>Category:</strong> <%= @podcast.category %></p>
+<p><strong>Episode Count:</strong> <%= @podcast.episode_count %></p>
+<p><strong>Average Duration:</strong> <%= @podcast.average_duration %> minutes</p>
+<p><strong>Host:</strong> <%= @podcast.host %></p>
+
+<p><strong>Description:</strong></p>
+<p><%= @podcast.description %></p>
+
+<p><%= link_to "Back to All Podcasts", podcasts_path %></p>
+

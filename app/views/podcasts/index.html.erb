@@ -1,0 +1,20 @@
+<h1>Podcast Directory</h1>
+
+<table>
+  <tr>
+    <th>Title</th>
+    <th>Category</th>
+    <th>Episode Count</th>
+    <th>Host</th>
+  </tr>
+
+  <% @podcasts.each do |podcast| %>
+    <tr>
+      <td><%= link_to podcast.title, podcast_path(podcast) %></td>
+      <td><%= podcast.category %></td>
+      <td><%= podcast.episode_count %></td>
+      <td><%= podcast.host %></td>
+    </tr>
+  <% end %>
+</table>
+
